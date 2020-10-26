@@ -13,6 +13,8 @@
 
 [기타 논의](Discussion)
 
+[슬랙 채팅](Slack_Chatting)
+
 ## 스크럼 기록
 
 [Week 1](스크럼_기록_w1)
