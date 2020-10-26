@@ -9,6 +9,8 @@
 
 [Git Commit Type](Git_Commit_Type)
 
+[기타](Discussion)
+
 ## 스크럼 기록
 
 [Week 1](스크럼_기록_w1)
