@@ -32,4 +32,4 @@ slack 채널에서 나온 이야기를 정리하고 있습니다. 확정된 사�
 
             ![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/60b46251-eae2-4ba2-ba4f-7b4a6d3fe8c0/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/60b46251-eae2-4ba2-ba4f-7b4a6d3fe8c0/Untitled.png)
 
-9. slack과 github 연동
+9. **slack과 github 연동**
