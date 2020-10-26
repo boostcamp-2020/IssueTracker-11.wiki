@@ -1,1 +1,1 @@
-Welcome to the IssueTracker-11 wiki!
+[a](./Github_Commit_Type)
