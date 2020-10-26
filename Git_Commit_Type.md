@@ -17,3 +17,8 @@ feat: 로그인 기능 구현
 - 내용2
 ...
 ```
+
+<br>
+
+## 참고자료
+- [깃 커밋 메시지 컨벤션](https://velog.io/@recordboy/%EA%B9%83-%EC%BB%A4%EB%B0%8B-%EB%A9%94%EC%8B%9C%EC%A7%80-%EC%BB%A8%EB%B2%A4%EC%85%98Git-Commit-Message-Convention)
