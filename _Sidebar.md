@@ -7,6 +7,8 @@
 
 [팀 그라운드 룰](팀_그라운드_룰)
 
+[Git Commit Type](Git_Commit_Type)
+
 ## 스크럼 기록
 
 [Week 1](스크럼_기록_w1)
