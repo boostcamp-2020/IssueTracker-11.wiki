@@ -28,8 +28,6 @@ slack 채널에서 나온 이야기를 정리하고 있습니다. 확정된 사�
     - 아래 링크는 커밋 메시지로 issue close하는 방법에 관한 링크
         - [https://www.hahwul.com/2018/07/27/closing-git-issue-with-commit/](https://www.hahwul.com/2018/07/27/closing-git-issue-with-commit/)
     - git 전략 초안 (임의로 만든 것이고 회의를 통해 상세 작성 예정, git issue tracking vs git flow )
-        - 아래 그림 참고 (flow)
-
-            ![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/60b46251-eae2-4ba2-ba4f-7b4a6d3fe8c0/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/60b46251-eae2-4ba2-ba4f-7b4a6d3fe8c0/Untitled.png)
+        - 그림은 슬랙 참고 (flow)
 
 9. **slack과 github 연동**
