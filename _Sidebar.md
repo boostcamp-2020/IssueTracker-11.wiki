@@ -1,5 +1,5 @@
 ## Global
-[Github 사용 규칙](Github 사용 규칙)
+[Github 사용 규칙](Github_사용_규칙)
 
 [Crong's Review for FE Development](Crong's-Review-for-FE-Development)
 
