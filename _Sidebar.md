@@ -1,16 +1,21 @@
 ## Global
 [Github 사용 규칙](Github_사용_규칙)
 
-[Crong's Review for FE Development](Crong's-Review-for-FE-Development)
+[기술 공유 내용](기술_공유_내용)
 
-## Weekly
-[HTML 기초](HTML-기초)
+[코딩 컨벤션](코딩_컨벤션)
 
-[CSS 기초](CSS-기초)
+[팀 그라운드 룰](팀_그라운드_룰)
 
-[CSS 레이아웃](CSS-레이아웃)
+## 스크럼 기록
 
-[CSS LESS](CSS-LESS)
+[Week 1](스크럼_기록_w1)
 
-[CSS 애니메이션](CSS-애니메이션)
+## 스프린트 계획 회의록
+
+[Week 1](스프린트_계획_회의록_w1)
+
+## 팀 회고록
+
+[Week 1](팀_회고록_w1)
 
