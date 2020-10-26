@@ -1,1 +1,1 @@
-[a](./Github_Commit_Type)
+[a](./Git_Commit_Type)
