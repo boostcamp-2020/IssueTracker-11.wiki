@@ -25,4 +25,11 @@
 
 ## iOS
 
-
+#### MARK 주석 순서
+1. IBInspectable
+2. IBOutlet
+3. Properties
+4. Lifecycle
+5. IBAction
+6. Methods
+7. Objc
