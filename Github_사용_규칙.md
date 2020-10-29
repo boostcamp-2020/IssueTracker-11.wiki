@@ -9,7 +9,7 @@
 - `Travis` CI 툴 적용
 - Commit 컨벤션 : `[플랫폼]` `공백` `type` `:` `공백` `제목` `공백` `#이슈번호`
   - 플랫폼 : IOS or WEB. 전부 대문자
-  - type : commit type(커밋메세지 컨벤션 참조). 영어 소문자
+  - type : commit type([Git Commit Type 참조](Git_Commit_Type)). 영어 소문자
   - commit 제목 : 한글,  앞뒤로 공백
   - 이슈번호 : 커밋 제목과 한칸 띄우고 작성
   
