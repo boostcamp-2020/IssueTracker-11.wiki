@@ -4,7 +4,7 @@
 - [Git Commit Type](Git_Commit_Type)
 - [코딩 컨벤션](코딩_컨벤션)
 - [기술 관련 공유](기술_공유_내용)
-- [트러블슈팅](기술_공유_내용)
+- [트러블슈팅](트러블슈팅)
 - [기타 논의](Discussion)
 - [슬랙 채팅](Slack_Chatting)
 <br>
