@@ -1,14 +1,14 @@
-## 1-1. GET
+## 1.1. GET
 <br>
 
-## 1-2. POST
+## 1.2. POST
 <br>
 
-## 1-3. PUT
+## 1.3. PUT
 <br>
 
-## 1-4. PATCH
+## 1.4. PATCH
 <br>
 
-## 1-5. DELETE
+## 1.5. DELETE
 <br>
