@@ -3,7 +3,7 @@
 
 ## 분류 및 요약
 ### [/users](./API_명세서_users)
-| 번호 | Method | URL    | Description|
+| # | Method | URL    | Description|
 |:--:|:-----------:| ----------|------------|
 | 1.1 | GET | /users/:id | id에 해당하는 유저 정보를 가져옵니다. |
 | 1.2 | POST | /users | 새로운 유저를 생성합니다. |
@@ -12,7 +12,7 @@
 | 1.5 | DELETE | /users/:id | `Hard Delete`: id에 해당하는 유저 정보를 실제 DB에서 삭제합니다. |
 
 ### [/milestones](./API_명세서_milestones)
-| 번호 | Method | URL    | Description|
+| # | Method | URL    | Description|
 |:--:|:-----------:| ----------|------------|
 | 2.1.1 | GET | /milestones | 모든 마일스톤 목록을 가져옵니다. |
 | 2.1.2 | GET | /milestones/:id/issues | id에 해당하는 마일스톤에 포함된 이슈목록을 가져옵니다. |
@@ -23,7 +23,7 @@
 | 2.5 | DELETE | /milestones/:id | `Hard Delete`: id에 해당하는 마일스톤을 실제 DB에서 삭제합니다. |
 
 ### [/labels](./API_명세서_labels)
-| 번호 | Method | URL    | Description|
+| # | Method | URL    | Description|
 |:--:|:-----------:| ----------|------------|
 | 3.1 | GET | /labels | 모든 레이블이 담긴 리스트를 가져옵니다. |
 | 3.2 | POST | /labels | 새로운 레이블을 생성합니다. |
@@ -32,7 +32,7 @@
 | 3.5 | DELETE | /labels/:id | `Hard Delete`: id에 해당하는 레이블을 실제 DB에서 삭제합니다. |
 
 ### [/issues](./API_명세서_issues)
-| 번호 | Method | URL    | Description|
+| # | Method | URL    | Description|
 |:--:|:-----------:| ----------|------------|
 | 4.1.1 | GET | /issues | 전체 이슈 목록을 가져옵니다. |
 | 4.1.2 | GET | /issues/:id | id에 해당하는 이슈에 포함된 comment 리스트를 가져옵니다. |
@@ -47,7 +47,7 @@
 | 4.5.3 | DELETE | /issues/assignees/:id | Request Body로 전달받은 이슈로부터 id에 해당하는 assignee를 삭제합니다. |
 
 ### [/comments](./API_명세서_comments)
-| 번호 | Method | URL    | Description|
+| # | Method | URL    | Description|
 |:--:|:-----------:| ----------|------------|
 | 5.1 | GET | /issues/:id/comments | id에 해당하는 issue의 모든 댓글을 가져옵니다. |
 | 5.2 | POST | /issues/:id/comments | id에 해당하는 이슈에 새로운 댓글을 생성하여 추가합니다. |
