@@ -61,12 +61,8 @@
 |:------:| ----------- |
 |  PUT  | /comments/:id |
 
-**❯❯❯ Response**
-```json    
-{
-    "status": "status message"
-}
-```
+**❯❯❯ Request & Response**
+- POST 메소드와 동일
 
 <br><br>
 
