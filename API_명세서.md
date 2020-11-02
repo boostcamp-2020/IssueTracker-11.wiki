@@ -56,7 +56,7 @@
 
 ## 참고설명
 * `Soft-Delete` 기능 구현을 위해, `PATCH` 메소드를 사용
-* Response의 Status Code의 경우, 아래 표를 참고하여 반환 
+* Response Status Code의 경우, 아래 표를 참고하여 반환 
 
   | status Code | status    | description|
   |:-----------:| ----------|------------|
