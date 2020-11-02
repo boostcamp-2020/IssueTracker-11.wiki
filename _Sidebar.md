@@ -15,7 +15,7 @@
 
 [슬랙 채팅](Slack_Chatting)
 
-## Docs
+## 📝 Docs
 
 [API 명세서](API_명세서)
 
