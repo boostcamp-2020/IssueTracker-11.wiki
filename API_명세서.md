@@ -10,7 +10,7 @@
 
 ### [/milestones](./API_명세서_milestones)
 | # | Method | URL    | Request Body | Description|
-|:--:|:-----------:| ----------|:---:|----------|
+|--|:-----------:| ----------|:---:|----------|
 | 2.1.1 | GET | /milestones | X  | 모든 마일스톤 목록을 가져옵니다. |
 | 2.1.2 | GET | /milestones/:id/issues | X  |  id에 해당하는 마일스톤에 포함된 이슈목록을 가져옵니다. |
 | 2.2 | POST | /milestones |  O  |  새로운 마일스톤을 생성합니다. |
@@ -30,7 +30,7 @@
 
 ### [/issues](./API_명세서_issues)
 | # | Method | URL    | Request Body | Description|
-|:--:|:-----------:| ----------|:---:|------------|
+|--|:-----------:| ----------|:---:|------------|
 | 4.1.1 | GET | /issues | X  |  전체 이슈 목록을 가져옵니다. |
 | 4.1.2 | GET | /issues/:id | X  |  id에 해당하는 이슈에 포함된 comment 리스트를 가져옵니다. |
 | 4.2.1 | POST | /issues |  O  |  새로운 이슈를 생성합니다. |
