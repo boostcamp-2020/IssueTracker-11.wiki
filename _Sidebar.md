@@ -15,6 +15,10 @@
 
 [슬랙 채팅](Slack_Chatting)
 
+## Docs
+
+[API 명세서](API_명세서)
+
 ## 📜 스크럼 기록
 
 [Week 1](스크럼_기록_w1)
