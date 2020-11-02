@@ -30,7 +30,6 @@
 **Response**
 ```json
 {
-    "status": "status message",
     "data": 
         [
             {
@@ -58,7 +57,6 @@
 **Response**
 ```json
 {
-    "status": "status message",
     "data": 
         [
             {issue1},
@@ -306,7 +304,7 @@
 **Request**
 ```json    
 {
-    "id": [issue_id, issue_id, ...]
+    "ids": [issue_id, issue_id, ...]
 }
 ```
 
@@ -334,7 +332,7 @@
 **Request**
 ```json    
 {
-    "issues": [ {issue}, {issue}, ... ]
+    "ids": [issue_id, issue_id, ...]
 }
 ```
 
@@ -352,7 +350,7 @@
 **Request**
 ```json    
 {
-    "id": [issue_id, issue_id, ...]
+    "ids": [issue_id, issue_id, ...]
 }
 ```
 
@@ -371,7 +369,7 @@
 **Response**
 ```json    
 {
-    "id": [issue_id, issue_id, ...]
+    "ids": [issue_id, issue_id, ...]
 }
 ```
 
@@ -479,8 +477,3 @@
 | Method | URL         | description                   |
 |:------:| ----------- |:--------------------------- |
 | DELETE | /comments/:id | 댓글을 삭제합니다|
-
-
-
-
-dr
