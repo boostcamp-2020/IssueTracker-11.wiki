@@ -21,7 +21,7 @@
 ## 1. User
 ---
 ## 2. Milestone
-### 2.1 GET
+### 2.1.1 GET
 
 | Method | URL         | description                   |
 |:------:| ----------- |:--------------------------- |
@@ -42,13 +42,31 @@
                 "updated_at":null,
                 "deleted_at":null,
                 "status":1,
-                "issues": []
+                "opened": 10,
+                "closed": 9
             },
             ...
         ]
 }
 ```
 
+### 2.1.2 GET (특정 마일스톤)
+| Method | URL         | description                   |
+|:------:| ----------- |:--------------------------- |
+|  GET  | /milestones/:id/issues | id에 해당하는 마일스톤의 이슈목록을 불러옵니다|
+
+**Response**
+```json
+{
+    "status": "status message",
+    "data": 
+        [
+            {issue1},
+            {issue2},
+            ...
+        ]
+}
+```
 ### 2.2 POST
 
 | Method | URL         | description                   |
