@@ -30,7 +30,6 @@
                 "updated_at":null,
                 "deleted_at":null,
             },
-            ...
         ]
 }
 ```
