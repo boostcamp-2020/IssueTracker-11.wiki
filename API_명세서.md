@@ -3,10 +3,10 @@
 
 ## 분류
 ### [/users](./API_명세서_users)
-### [/milestones]()
-### [/labels]()
-### [/issues]()
-### [/comments]()
+### [/milestones](./API_명세서_milestones)
+### [/labels](./API_명세서_labels)
+### [/issues](./API_명세서_issues)
+### [/comments](./API_명세서_comments)
 
 ## 참고설명
 * `Soft-Delete` 기능 구현을 위해, `PATCH` 메소드를 사용
