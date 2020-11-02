@@ -1,6 +1,3 @@
-# API 명세서
-<br>
-
 ## 분류 및 요약
 ### [/users](./API_명세서_users)
 | # | Method | URL    | Description|
