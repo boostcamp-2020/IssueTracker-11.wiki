@@ -8,6 +8,8 @@
 ### [/issues](./API_명세서_issues)
 ### [/comments](./API_명세서_comments)
 
+<br><br>
+
 ## 참고설명
 * `Soft-Delete` 기능 구현을 위해, `PATCH` 메소드를 사용
 * Response의 Status Code의 경우, 아래 표를 참고하여 반환 
