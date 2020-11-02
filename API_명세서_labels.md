@@ -7,15 +7,6 @@
 |:------:| ----------- |
 |  GET  | /labels |
 
-**❯❯❯ Request**
-```json    
-{
-    "name": "backend",
-    "description": "backend관련",
-    "color": "#ffffff",
-}
-```
-
 **❯❯❯ Response**
 ```json
 {
