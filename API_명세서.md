@@ -42,8 +42,8 @@
                 "updated_at":null,
                 "deleted_at":null,
                 "status":1,
-                "opened": 10,
-                "closed": 9
+                "open_number": 10,
+                "closed_number": 9
             },
             ...
         ]
