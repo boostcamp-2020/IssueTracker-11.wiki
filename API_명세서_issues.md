@@ -314,3 +314,34 @@
     "status": "status message"
 }
 ```
+
+<br><br>
+
+## 4.5.4. DELETE
+**❯❯❯ 설명**
+- Request Body로 전달받은 이슈에서 milestone을 삭제합니다.
+- 이슈당 최대 한 개의 milestone만을 가질 수 있기 때문에, milestone의 id는 불필요. 
+
+**❯❯❯ Form**
+| Method | URL         |
+|:------:| ----------- |
+|  DELETE  | /issues/milestones |
+
+**❯❯❯ Request**
+```json    
+{
+    "ids": 
+        [ 
+            "${issue_id}", 
+            "${issue_id}", 
+            "${issue_id}", 
+        ]
+}
+```
+
+**❯❯❯ Response**
+```json    
+{
+    "status": "status message"
+}
+```
