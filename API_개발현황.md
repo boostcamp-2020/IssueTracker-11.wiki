@@ -1,3 +1,3 @@
 ## users
-- [ ] GET dsdfsdf
+- [x] GET dsdfsdf
 - [ ] POST sdfdsf
