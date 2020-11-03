@@ -33,12 +33,10 @@
 - [ ] GET : id에 해당하는 이슈에 포함된 comment 리스트를 가져옵니다.
 - [x] POST : 체크박스로 선택된 이슈들에 "id에 해당되는 labels"를 일괄 추가합니다.
 - [x] POST : 체크박스로 선택된 이슈들에 "id에 해당되는 assignee"를 일괄 추가합니다.
-- [ ] POST : 체크박스로 선택된 이슈들에 "id에 해당되는 milestones"를 일괄 추가합니다.
+- [x] POST : 체크박스로 선택된 이슈들에 "id에 해당되는 milestones"를 일괄 추가합니다.
 - [x] DELETE : 체크박스로 선택된 이슈들에 "id에 해당되는 labels"를 일괄 삭제합니다.
 - [x] DELETE : 체크박스로 선택된 이슈들에 "id에 해당되는 assignee"를 일괄 삭제합니다.
-- [ ] DELETE : 체크박스로 선택된 이슈들에 "id에 해당되는 milestones"를 일괄 삭제합니다.
-
-전체 추가 로직은 작성하였으나 아직 route 분기를 만들지 않았음.
+- [x] DELETE : 체크박스로 선택된 이슈들에 "id에 해당되는 milestones"를 일괄 삭제합니다. // DB issues table이 not null로 되어 있어서 고쳐야합니다.
 
 ## /comments
 - [x] GET : id에 해당하는 이슈의 모든 댓글을 가져 옵니다.
