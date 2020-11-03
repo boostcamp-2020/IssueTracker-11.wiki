@@ -9,10 +9,8 @@
 - [슬랙 채팅](Slack_Chatting)
 
 ## 📝 Docs
-
-[API 명세서](API_명세서)
-
-[API 개발현황](API_개발현황)
+- [API 명세서](API_명세서)
+- [API 개발현황](API_개발현황)
 
 ## 📜 스크럼 기록
 
