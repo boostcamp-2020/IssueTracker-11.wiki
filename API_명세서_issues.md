@@ -143,6 +143,36 @@
 ```
 <br><br>
 
+## 4.2.4 POST
+**❯❯❯ 설명**
+- 체크박스로 선택된 모든 이슈들에 id에 해당하는 마일스톤을 일괄 추가하기 위함.
+- Request Body에 담긴 모든 이슈들에 id에 해당하는 마일스톤을 추가합니다.
+
+**❯❯❯ Form**
+| Method | URL         |
+|:------:| ----------- |
+|  POST  | /issues/milestones/:id |
+
+**❯❯❯ Request**
+```json    
+{
+    "ids": 
+        [ 
+            "${issue_id}", 
+            "${issue_id}", 
+            "${issue_id}", 
+        ]
+}
+```
+
+**❯❯❯ Response**
+```json    
+{
+    "status": "status message"
+}
+```
+<br><br>
+
 ## 4.3. PUT
 **❯❯❯ 설명**
 - id에 해당하는 이슈의 정보를 수정합니다.
