@@ -1,4 +1,4 @@
-## 🌏 Global
+### 🌏 Global
 - [팀 그라운드 룰](팀_그라운드_룰)
 - [Github 사용 규칙](Github_사용_규칙)
 - [Git Commit Type](Git_Commit_Type)
