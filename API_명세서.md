@@ -34,15 +34,15 @@
 | 4.1.1 | GET | /issues | X  |  전체 이슈 목록을 가져옵니다. |
 | 4.1.2 | GET | /issues/:id | X  |  id에 해당하는 이슈에 포함된 comment 리스트를 가져옵니다. |
 | 4.2.1 | POST | /issues |  O  |  새로운 이슈를 생성합니다. |
-| 4.2.2 | POST | /issues/labels/:id | O  |  체크박스로 선택된 모든 이슈들에 id에 해당하는 label을 일괄 추가합니다. |
-| 4.2.3 | POST | /issues/assignees/:id | O  |  체크박스로 선택된 모든 이슈들에 id에 해당하는 assignee를 일괄 추가합니다. |
-| 4.2.4 | POST | /issues/milestones/:id | O  |  체크박스로 선택된 모든 이슈들에 id에 해당하는 마일스톤을 일괄 추가합니다. |
+| 4.2.2 | POST | /issues/labels/:id | O  |  체크박스로 선택된 이슈(들)에 id에 해당하는 label을 일괄 추가합니다. |
+| 4.2.3 | POST | /issues/assignees/:id | O  |  체크박스로 선택된 이슈(들)에 id에 해당하는 assignee를 일괄 추가합니다. |
+| 4.2.4 | POST | /issues/milestones/:id | O  |  체크박스로 선택된 이슈(들)에 id에 해당하는 마일스톤을 일괄 추가합니다. |
 | 4.3 | PUT | /issues/:id | O  |  id에 해당하는 이슈의 정보를 수정합니다. |
 | 4.4.1 | PATCH | /issues/:id |  X |  `Soft Delete`: id에 해당하는 이슈를 삭제합니다. |
-| 4.4.2 | PATCH | /issues/status | O  |  `Mark as`: 체크박스로 선택된 모든 이슈들의 개폐여부를 일괄 변경합니다. |
+| 4.4.2 | PATCH | /issues/status | O  |  `Mark as`: 체크박스로 선택된 이슈(들)의 개폐여부를 일괄 변경합니다. |
 | 4.5.1 | DELETE | /issues/:id | X  |  `Hard Delete`: id에 해당하는 이슈를 실제 DB에서 삭제합니다. |
-| 4.5.2 | DELETE | /issues/labels/:id | O  |  Request Body로 전달받은 이슈로부터 id에 해당하는 레이블을 삭제합니다. |
-| 4.5.3 | DELETE | /issues/assignees/:id | O  |  Request Body로 전달받은 이슈로부터 id에 해당하는 assignee를 삭제합니다. |
+| 4.5.2 | DELETE | /issues/labels/:id | O  |  Request Body로 전달받은 이슈(들)에서 id에 해당하는 레이블을 삭제합니다. |
+| 4.5.3 | DELETE | /issues/assignees/:id | O  |  Request Body로 전달받은 이슈(들)에서 id에 해당하는 assignee를 삭제합니다. |
 
 ### [/comments](./API_명세서_comments)
 | # | Method | URL    | Request Body | Description|
