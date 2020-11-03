@@ -43,6 +43,7 @@
 | 4.5.1 | DELETE | /issues/:id | X  |  `Hard Delete`: id에 해당하는 이슈를 실제 DB에서 삭제합니다. |
 | 4.5.2 | DELETE | /issues/labels/:id | O  |  Request Body로 전달받은 이슈(들)에서 id에 해당하는 레이블을 삭제합니다. |
 | 4.5.3 | DELETE | /issues/assignees/:id | O  |  Request Body로 전달받은 이슈(들)에서 id에 해당하는 assignee를 삭제합니다. |
+| 4.5.4 | DELETE | /issues/milestones |  O  |  Request Body로 전달받은 이슈(들)에서 milestone을 삭제합니다. |
 
 ### [/comments](./API_명세서_comments)
 | # | Method | URL    | Request Body | Description|
