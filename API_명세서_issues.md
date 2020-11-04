@@ -42,7 +42,7 @@
 **❯❯❯ Response**
 ```json
 {
-            {
+    "issue": {
                 "issue_id": 1,
                 "title": "title_name",
                 "contents": null,
@@ -54,14 +54,13 @@
                 "created_at": "2020-10-30T11:27:25.000Z",
                 "updated_at": null,
                 "deleted_at": null,
-                "comments": 
-                    [
-                        "${comment}", 
-                        "${comment}",
-                        "${comment}",
-                    ]
-            },
-
+    "comments": 
+        [
+            "${comment}", 
+            "${comment}",
+            "${comment}",
+        ]
+    },
 }
 ```
 
