@@ -15,7 +15,7 @@
 | 2.1.2 | GET | /milestones/:id/issues | X  |  id에 해당하는 마일스톤에 포함된 이슈목록을 가져옵니다. |
 | 2.2 | POST | /milestones |  O  |  새로운 마일스톤을 생성합니다. |
 | 2.3 | PUT | /milestones/:id |  O  |  id에 해당하는 마일스톤 정보를 수정합니다. |
-| 2.4.1 | PATCH | /milestones/:id | X  |  `Soft Delete`: id에 해당하는 마일스톤을 삭제합니다. |
+| 2.4.1 | PATCH | /milestones/ | O  |  `Soft Delete`: id에 해당하는 마일스톤을 삭제합니다. |
 | 2.4.2 | PATCH | /milestones/:id/status | X  |  id에 해당하는 마일스톤의 개/폐여부를 변경합니다. |
 | 2.5 | DELETE | /milestones/:id | X  |  `Hard Delete`: id에 해당하는 마일스톤을 실제 DB에서 삭제합니다. |
 
