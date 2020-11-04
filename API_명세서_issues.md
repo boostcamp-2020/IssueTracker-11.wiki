@@ -42,12 +42,26 @@
 **❯❯❯ Response**
 ```json
 {
-    "comments": 
-        [
-            "${comment}", 
-            "${comment}",
-            "${comment}",
-        ]
+            {
+                "issue_id": 1,
+                "title": "title_name",
+                "contents": null,
+                "status": 1,
+                "author": "${user_id}",
+                "assignees": [ "${user}", "${user}", "${user}", ],
+                "labels": [ "${label}", "${label}", "${label}", ],
+                "milestone": "${milestone}",
+                "created_at": "2020-10-30T11:27:25.000Z",
+                "updated_at": null,
+                "deleted_at": null,
+                "comments": 
+                    [
+                        "${comment}", 
+                        "${comment}",
+                        "${comment}",
+                    ]
+            },
+
 }
 ```
 
