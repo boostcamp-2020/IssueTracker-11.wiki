@@ -17,15 +17,43 @@
                 "title": "title_name",
                 "contents": null,
                 "status": 1,
-                "author": "${user_id}",
-                "assignees": [ "${user}", "${user}", "${user}", ],
-                "labels": [ "${label}", "${label}", "${label}", ],
-                "milestone": "${milestone}",
+                "author": {
+                             "user_id": 10,
+                             "nickname": "messi"
+                          },
+                "assignees": [ 
+                                {
+                                   "user_id": 2,
+                                   "nickname":"kakasoo"
+                                },
+                                {
+                                   "user_id": 4,
+                                   "nickname":"jay"
+                                },
+                             ],
+                "labels": [ 
+                             {
+                                "label_id": 2,
+                                "name":"something",
+                                "color":"#65D65A"
+                             },
+                             {
+                                "label_id": 3,
+                                "name":"anything",
+                                "color":"#ffffff"
+                             },
+                          ],
+                "milestone": {
+                                "milestone_id": 16,
+                                "title": "blah blah"
+                             },
                 "created_at": "2020-10-30T11:27:25.000Z",
                 "updated_at": null,
                 "deleted_at": null,
             },
-        ]
+        ],
+    "open_number": 14,
+    "closed_number": 1     
 }
 ```
 <br><br>
