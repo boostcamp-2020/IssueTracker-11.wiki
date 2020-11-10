@@ -32,7 +32,8 @@
 | # | Method | URL    | Request Body | Description|
 |--|:-----------:| ----------|:---:|------------|
 | 4.1.1 | GET | /issues | X  |  전체 이슈 목록을 가져옵니다. |
-| 4.1.2 | GET | /issues/:id/comments | X  |  id에 해당하는 이슈에 포함된 comment 리스트를 가져옵니다. |
+| 4.1.2 | GET | /issues/:id | X  |  특정 이슈의 정보를 가져옵니다. |
+| 4.1.3 | GET | /issues/:id/comments | X  |  id에 해당하는 이슈에 포함된 comment 리스트를 가져옵니다. |
 | 4.2.1 | POST | /issues |  O  |  새로운 이슈를 생성합니다. |
 | 4.2.2 | POST | /issues/labels/:id | O  |  체크박스로 선택된 이슈(들)에 id에 해당하는 label을 일괄 추가합니다. |
 | 4.2.3 | POST | /issues/assignees/:id | O  |  체크박스로 선택된 이슈(들)에 id에 해당하는 assignee를 일괄 추가합니다. |
