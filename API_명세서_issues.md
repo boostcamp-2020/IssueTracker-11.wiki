@@ -61,6 +61,61 @@
 
 ## 4.1.2 GET
 **❯❯❯ 설명**
+- id에 해당하는 이슈의 정보를 가져옵니다
+
+**❯❯❯ Form**
+| Method | URL         |
+|:------:| ----------- |
+|  GET  | /issues/:id |
+
+**❯❯❯ Response**
+```json
+{
+    "issue_id": 1,
+    "title": "title_name",
+    "contents": null,
+    "status": 1,
+    "author": {
+                    "user_id": 10,
+                    "nickname": "messi"
+              },
+    "assignees": [ 
+                    {
+                        "user_id": 2,
+                        "nickname":"kakasoo"
+                    },
+                    {
+                        "user_id": 4,
+                        "nickname":"jay"
+                    },
+                 ],
+    "labels": [ 
+                {
+                    "label_id": 2,
+                    "name":"something",
+                    "color":"#65D65A"
+                },
+                {
+                    "label_id": 3,
+                    "name":"anything",
+                    "color":"#ffffff"
+                },
+               ],
+    "milestone": {
+                    "milestone_id": 16,
+                    "title": "blah blah",
+                    "status": 1
+                 },
+    "created_at": "2020-10-30T11:27:25.000Z",
+    "updated_at": null,
+    "deleted_at": null,
+}
+```
+
+<br><br>
+
+## 4.1.3 GET
+**❯❯❯ 설명**
 - id에 해당하는 이슈에 포함된 comment 리스트를 가져옵니다.
 
 **❯❯❯ Form**
