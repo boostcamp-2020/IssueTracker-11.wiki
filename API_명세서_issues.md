@@ -146,7 +146,7 @@
 **❯❯❯ Response**
 ```json
 {
-    "status": OK,
+    "status": "OK",
     "data": 
             [ 
               {
