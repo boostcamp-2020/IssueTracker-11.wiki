@@ -106,6 +106,26 @@
                     "title": "blah blah",
                     "status": 1
                  },
+    "comments": [ 
+                  {
+                      "comment_id": 17,
+                      "contents": "blah blah",
+                      "issue_id": 1,
+                      "created_at": "blah blah",
+                      "updated_at": "blah blah",
+                      "deleted_at": "blah blah",
+                      "author": 1
+                   },
+                  {
+                      "comment_id": 18,
+                      "contents": "blah blah",
+                      "issue_id": 1,
+                      "created_at": "blah blah",
+                      "updated_at": "blah blah",
+                      "deleted_at": "blah blah",
+                      "author": 1
+                   },
+                ]
     "created_at": "2020-10-30T11:27:25.000Z",
     "updated_at": null,
     "deleted_at": null,
@@ -121,30 +141,33 @@
 **❯❯❯ Form**
 | Method | URL         |
 |:------:| ----------- |
-|  GET  | /issues/:id |
+|  GET  | /issues/:id/comments |
 
 **❯❯❯ Response**
 ```json
 {
-    "issue": {
+    "status": OK,
+    "data": 
+            [ 
+              {
+                "comment_id": 17,
+                "contents": "blah blah",
                 "issue_id": 1,
-                "title": "title_name",
-                "contents": null,
-                "status": 1,
-                "author": "${user_id}",
-                "assignees": [ "${user}", "${user}", "${user}", ],
-                "labels": [ "${label}", "${label}", "${label}", ],
-                "milestone": "${milestone}",
-                "created_at": "2020-10-30T11:27:25.000Z",
-                "updated_at": null,
-                "deleted_at": null,
-    "comments": 
-        [
-            "${comment}", 
-            "${comment}",
-            "${comment}",
-        ]
-    },
+                "created_at": "blah blah",
+                "updated_at": "blah blah",
+                "deleted_at": "blah blah",
+                "author": 1
+              },
+              {
+                "comment_id": 15,
+                "contents": "blah blah",
+                "issue_id": 1,
+                "created_at": "blah blah",
+                "updated_at": "blah blah",
+                "deleted_at": "blah blah",
+                "author": 1
+              },
+            ]
 }
 ```
 
