@@ -125,7 +125,7 @@
                       "deleted_at": "blah blah",
                       "author": 1
                    },
-                ]
+                ],
     "created_at": "2020-10-30T11:27:25.000Z",
     "updated_at": null,
     "deleted_at": null,
